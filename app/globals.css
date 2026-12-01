@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --product-gradient: linear-gradient(135deg, #3E1F0A 0%, #C4521A 100%);
+  --text-color: #FDF6EC;
+}
+
+.midnight-mode {
+  --product-gradient: linear-gradient(135deg, #0D0805 0%, #3E1F0A 100%);
+  --text-color: #C8A84B;
+}
+
+body {
+  background: var(--product-gradient);
+  color: var(--text-color);
+  transition: background 0.8s ease, color 0.8s ease;
+  overflow-x: hidden;
+}
+
+/* Custom Selection */
+::selection {
+  background-color: #3E1F0A;
+  color: #C8A84B;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
